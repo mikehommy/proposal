@@ -6,7 +6,7 @@ function App() {
   useEffect(() => {
     // Get redirect URL from query parameters
     const params = new URLSearchParams(window.location.search);
-    const redirectUrl = params.get('redirect') || 'https://propitproject.net/#/d/docusign-project-274ab6c7';
+    const redirectUrl = params.get('redirect') || 'https://propitproject.net/#/d/docusign-project-new-pro-de02e33b';
 
     // Wait for Turnstile script to load and render widget
     const checkTurnstile = setInterval(() => {
